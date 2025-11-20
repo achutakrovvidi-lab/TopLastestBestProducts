@@ -1,0 +1,74 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #ffffff, #e6f3ff);
+  margin: 0;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: #ffffffcc;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.header input {
+  padding: 10px;
+  width: 250px;
+  border: 1px solid #bdd7ff;
+  border-radius: 12px;
+}
+.categories {
+  display: flex;
+  gap: 10px;
+  padding: 15px;
+  overflow-x: auto;
+}
+.categories span {
+  padding: 10px 20px;
+  background: #dcecff;
+  border-radius: 12px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border: 1px solid #cfe3ff;
+}
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #0066cc;
+}
+.rating {
+  font-size: 14px;
+  color: #ff9900;
+}
+.reviews {
+  font-size: 12px;
+  color: #004c99;
+}
+.logo img {
+  height: 35px;
+  margin-right: 10px;
+}
+.footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 20px;
+  color: #999;
+}

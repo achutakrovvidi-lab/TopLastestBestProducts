@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Affiliate Store - Static</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+<header class="header">
+  <h1>Affiliate Store</h1>
+  <input type="text" id="search" placeholder="Search products..." onkeyup="filterProducts()">
+</header>
+
+<div class="categories">
+  <span onclick="filterCategory('All')">All</span>
+  <span onclick="filterCategory('Mobiles')">Mobiles</span>
+  <span onclick="filterCategory('Laptops')">Laptops</span>
+  <span onclick="filterCategory('Home Appliances')">Home Appliances</span>
+</div>
+
+<div class="grid" id="productGrid"></div>
+
+<footer class="footer">
+  © 2025 Affiliate Store — Powered by Amazon & Flipkart Affiliates
+</footer>
+
+<script src="products.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
